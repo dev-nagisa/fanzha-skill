@@ -6,7 +6,7 @@ param(
     [string]$Mode
 )
 
-$Repo = "nagisa-win/fanzha-skill"
+$Repo = "dev-nagisa/fanzha-skill"
 $RepoUrl = "https://github.com/$Repo.git"
 $ZipUrl = "https://github.com/$Repo/archive/refs/heads/master.zip"
 

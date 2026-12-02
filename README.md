@@ -9,9 +9,9 @@
 <br>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Claude%20Code-6e40c9?logo=claude&logoColor=white)](https://github.com/nagisa-win/fanzha-skill)
-[![Stars](https://img.shields.io/github/stars/nagisa-win/fanzha-skill?style=social)](https://github.com/nagisa-win/fanzha-skill/stargazers)
-[![Forks](https://img.shields.io/github/forks/nagisa-win/fanzha-skill?style=social)](https://github.com/nagisa-win/fanzha-skill/forks)
+[![Platform](https://img.shields.io/badge/Platform-Claude%20Code-6e40c9?logo=claude&logoColor=white)](https://github.com/dev-nagisa/fanzha-skill)
+[![Stars](https://img.shields.io/github/stars/dev-nagisa/fanzha-skill?style=social)](https://github.com/dev-nagisa/fanzha-skill/stargazers)
+[![Forks](https://img.shields.io/github/forks/dev-nagisa/fanzha-skill?style=social)](https://github.com/dev-nagisa/fanzha-skill/forks)
 [![Language](https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E4%B8%AD%E6%96%87-red)]()
 
 <br>
@@ -157,12 +157,12 @@ fanzha-skill/
 
 ```bash
 # 全局安装（推荐，所有项目生效）
-bash <(curl -fsSL https://raw.githubusercontent.com/nagisa-win/fanzha-skill/master/install.sh) global
+bash <(curl -fsSL https://raw.githubusercontent.com/dev-nagisa/fanzha-skill/master/install.sh) global
 ```
 
 ```bash
 # 项目级安装（仅当前目录生效）
-bash <(curl -fsSL https://raw.githubusercontent.com/nagisa-win/fanzha-skill/master/install.sh) project
+bash <(curl -fsSL https://raw.githubusercontent.com/dev-nagisa/fanzha-skill/master/install.sh) project
 ```
 
 </td>
@@ -170,12 +170,12 @@ bash <(curl -fsSL https://raw.githubusercontent.com/nagisa-win/fanzha-skill/mast
 
 ```powershell
 # 全局安装（推荐）
-irm https://raw.githubusercontent.com/nagisa-win/fanzha-skill/master/install.ps1 | iex
+irm https://raw.githubusercontent.com/dev-nagisa/fanzha-skill/master/install.ps1 | iex
 ```
 
 ```powershell
 # 或先下载再运行
-irm https://raw.githubusercontent.com/nagisa-win/fanzha-skill/master/install.ps1 -OutFile install.ps1
+irm https://raw.githubusercontent.com/dev-nagisa/fanzha-skill/master/install.ps1 -OutFile install.ps1
 .\install.ps1 global
 ```
 
@@ -188,7 +188,7 @@ irm https://raw.githubusercontent.com/nagisa-win/fanzha-skill/master/install.ps1
 ### 手动安装
 
 ```bash
-git clone https://github.com/nagisa-win/fanzha-skill.git
+git clone https://github.com/dev-nagisa/fanzha-skill.git
 
 # 全局安装
 cp -r fanzha-skill/skills/ ~/.claude/skills/
@@ -277,7 +277,7 @@ Skill 被自动加载后无需手动操作，在日常对话中自动生效：
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=nagisa-win/fanzha-skill&type=Date)](https://star-history.com/#nagisa-win/fanzha-skill&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=dev-nagisa/fanzha-skill&type=Date)](https://star-history.com/#dev-nagisa/fanzha-skill&Date)
 
 <div align="center">
 

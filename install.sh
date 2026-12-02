@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPO="nagisa-win/fanzha-skill"
+REPO="dev-nagisa/fanzha-skill"
 REPO_URL="https://github.com/${REPO}.git"
 
 RED='\033[0;31m'
