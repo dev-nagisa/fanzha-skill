@@ -46,9 +46,9 @@ function Download-Zip($dest) {
 }
 
 function Install-To($target, $src) {
-    $claudeDir = Join-Path $target ".claude"
-    $skillDir = Join-Path $claudeDir "skills"
-    $rulesDir = Join-Path $claudeDir "rules"
+    $agentDir = Join-Path $target ".agents"
+    $skillDir = Join-Path $agentDir "skills"
+    $rulesDir = Join-Path $agentDir "rules"
     $fanzhaDir = Join-Path $skillDir "反诈"
     $refsDir = Join-Path $fanzhaDir "references"
 
@@ -59,7 +59,7 @@ function Install-To($target, $src) {
     Copy-Item -Path "$srcSkill\*" -Destination $fanzhaDir -Recurse -Force
     Copy-Item -Path (Join-Path $src "rules\反诈-guard.md") -Destination $rulesDir -Force
 
-    Write-Ok "已安装到 $claudeDir"
+    Write-Ok "已安装到 $agentDir"
 }
 
 function Install-Global($src) {
@@ -69,13 +69,13 @@ function Install-Global($src) {
         exit 1
     }
     Install-To $homeDir $src
-    Write-Ok "全局安装完成 — 所有 Claude Code 项目将自动生效"
+    Write-Ok "全局安装完成 — 所有 AI Agent 项目将自动生效"
 }
 
 function Install-Project($src) {
     $targetDir = if ($env:FANZHA_PROJECT_DIR) { $env:FANZHA_PROJECT_DIR } else { $PWD.Path }
-    if (-not (Test-Path (Join-Path $targetDir ".claude"))) {
-        Write-Info "当前目录 $targetDir 未检测到 .claude 目录，将自动创建"
+    if (-not (Test-Path (Join-Path $targetDir ".agents"))) {
+        Write-Info "当前目录 $targetDir 未检测到 .agents 目录，将自动创建"
     }
     Install-To $targetDir $src
     Write-Ok "项目级安装完成 — 仅在 $targetDir 下生效"
@@ -95,7 +95,7 @@ function Print-Result {
     Write-Host "  安装成功！" -ForegroundColor Green
     Write-Host ""
     Write-Host "  接下来："
-    Write-Host "  1. 在项目目录启动 Claude Code"
+    Write-Host "  1. 在项目目录启动 AI Agent"
     Write-Host "  2. Skill 和 Rule 将自动加载"
     Write-Host "  3. 尝试发送「反诈检查」测试"
     Write-Host ""

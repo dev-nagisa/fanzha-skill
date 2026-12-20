@@ -74,16 +74,16 @@ download_repo() {
 install_to() {
     local target="$1"
     local src="$2"
-    local claude_dir="${target}/.claude"
+    local agent_dir="${target}/.agents"
 
-    mkdir -p "${claude_dir}/skills/反诈/references"
-    mkdir -p "${claude_dir}/rules"
+    mkdir -p "${agent_dir}/skills/反诈/references"
+    mkdir -p "${agent_dir}/rules"
 
-    cp -r "${src}/skills/反诈/"* "${claude_dir}/skills/反诈/"
-    cp -r "${src}/skills/反诈/references/"* "${claude_dir}/skills/反诈/references/"
-    cp "${src}/rules/反诈-guard.md" "${claude_dir}/rules/反诈-guard.md"
+    cp -r "${src}/skills/反诈/"* "${agent_dir}/skills/反诈/"
+    cp -r "${src}/skills/反诈/references/"* "${agent_dir}/skills/反诈/references/"
+    cp "${src}/rules/反诈-guard.md" "${agent_dir}/rules/反诈-guard.md"
 
-    ok "已安装到 ${claude_dir}"
+    ok "已安装到 ${agent_dir}"
 }
 
 install_global() {
@@ -94,7 +94,7 @@ install_global() {
         exit 1
     fi
     install_to "${home_dir}" "${src}"
-    ok "全局安装完成 — 所有 Claude Code 项目将自动生效"
+    ok "全局安装完成 — 所有 AI Agent 项目将自动生效"
 }
 
 install_project() {
@@ -107,8 +107,8 @@ install_project() {
         target_dir="$(pwd)"
     fi
 
-    if [[ ! -f "${target_dir}/.claude" && ! -d "${target_dir}/.claude" ]]; then
-        info "当前目录 ${target_dir} 未检测到 .claude 目录，将自动创建"
+    if [[ ! -f "${target_dir}/.agents" && ! -d "${target_dir}/.agents" ]]; then
+        info "当前目录 ${target_dir} 未检测到 .agents 目录，将自动创建"
     fi
 
     install_to "${target_dir}" "${src}"
@@ -127,7 +127,7 @@ print_result() {
     printf "${BOLD}  ━━━━━━━━━━━━━━━━━━━━━━${RESET}\n"
     printf "${GREEN}${BOLD}  安装成功！${RESET}\n\n"
     printf "  接下来：\n"
-    printf "  1. 在项目目录启动 Claude Code\n"
+    printf "  1. 在项目目录启动 AI Agent\n"
     printf "  2. Skill 和 Rule 将自动加载\n"
     printf "  3. 尝试发送「反诈检查」测试\n\n"
     printf "  手动触发关键词：\n"
@@ -159,8 +159,8 @@ main() {
         project|p) mode="project" ;;
         *)
             err "用法: install.sh [global|project]"
-            err "  global  — 安装到 ~/.claude（所有项目生效）"
-            err "  project — 安装到当前目录/.claude（仅当前项目生效）"
+            err "  global  — 安装到 ~/.agents（所有项目生效）"
+            err "  project — 安装到当前目录/.agents（仅当前项目生效）"
             exit 1
             ;;
     esac

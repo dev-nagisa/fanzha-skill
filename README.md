@@ -2,14 +2,14 @@
 
 <img src="docs/banner.svg" alt="反诈守护 Skill" width="640">
 
-**AI 反诈守护助手 — 为 Claude Code 注入安全感知能力**
+**AI 反诈守护助手 — 为 AI 编程助手注入安全感知能力**
 
 持续监控对话中的 AI 幻觉、异常网络信息、诈骗风险，主动预警并引导求助
 
 <br>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Claude%20Code-6e40c9?logo=claude&logoColor=white)](https://github.com/dev-nagisa/fanzha-skill)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![Platform](https://img.shields.io/badge/Platform-Agent%20Skill-6e40c9)](https://github.com/dev-nagisa/fanzha-skill)
 [![Stars](https://img.shields.io/github/stars/dev-nagisa/fanzha-skill?style=social)](https://github.com/dev-nagisa/fanzha-skill/stargazers)
 [![Forks](https://img.shields.io/github/forks/dev-nagisa/fanzha-skill?style=social)](https://github.com/dev-nagisa/fanzha-skill/forks)
 [![Language](https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E4%B8%AD%E6%96%87-red)]()
@@ -116,7 +116,7 @@ L1 附注提醒 → L2 警告框 → L3 紧急报警 + 热线
 ```
 fanzha-skill/
 ├── README.md                              # 本文件
-├── LICENSE                                # MIT
+├── LICENSE                                # MITNC-1.0
 ├── install.sh                             # 一键安装脚本（macOS/Linux/WSL/Git Bash）
 ├── install.ps1                            # 一键安装脚本（Windows PowerShell）
 ├── docs/
@@ -183,7 +183,7 @@ irm https://raw.githubusercontent.com/dev-nagisa/fanzha-skill/master/install.ps1
 </tr>
 </table>
 
-> 安装脚本无需手动 clone，自动下载并部署到 `~/.claude`（全局）或 `./.claude`（项目级）目录。支持 git / curl / wget 三种下载方式自动降级。
+> 安装脚本无需手动 clone，自动下载并部署到 `~/.agents`（全局）或 `./.agents`（项目级）目录。支持 git / curl / wget 三种下载方式自动降级。
 
 ### 手动安装
 
@@ -191,12 +191,12 @@ irm https://raw.githubusercontent.com/dev-nagisa/fanzha-skill/master/install.ps1
 git clone https://github.com/dev-nagisa/fanzha-skill.git
 
 # 全局安装
-cp -r fanzha-skill/skills/ ~/.claude/skills/
-cp -r fanzha-skill/rules/ ~/.claude/rules/
+cp -r fanzha-skill/skills/ ~/.agents/skills/
+cp -r fanzha-skill/rules/ ~/.agents/rules/
 
 # 或项目级安装
-cp -r fanzha-skill/skills/ your-project/.claude/skills/
-cp -r fanzha-skill/rules/ your-project/.claude/rules/
+cp -r fanzha-skill/skills/ your-project/.agents/skills/
+cp -r fanzha-skill/rules/ your-project/.agents/rules/
 ```
 
 ## 使用方式
@@ -283,7 +283,7 @@ Skill 被自动加载后无需手动操作，在日常对话中自动生效：
 
 ---
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 **如果这个项目帮到了你，请给个 Star ⭐**
 
